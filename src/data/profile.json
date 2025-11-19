@@ -1,0 +1,90 @@
+{
+  "profile": {
+    "name": "María González",
+    "title": "Consultora en Transformación Digital",
+    "tagline": "Estrategia, tecnología, inteligencia de datos y cumplimiento legal para que las empresas sean más eficientes, seguras y rentables.",
+    "photo": "https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?w=400&h=400&fit=crop",
+    "hero": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=1920&h=500&fit=crop"
+  },
+  "socialLinks": [
+    {
+      "name": "WhatsApp",
+      "icon": "whatsapp",
+      "url": "https://wa.me/1234567890",
+      "color": "#25D366"
+    },
+    {
+      "name": "YouTube",
+      "icon": "youtube",
+      "url": "https://youtube.com/@tucanal",
+      "color": "#FF0000"
+    },
+    {
+      "name": "TikTok",
+      "icon": "tiktok",
+      "url": "https://tiktok.com/@tuusuario",
+      "color": "#000000"
+    },
+    {
+      "name": "Facebook",
+      "icon": "facebook",
+      "url": "https://facebook.com/tuperfil",
+      "color": "#1877F2"
+    },
+    {
+      "name": "Twitter",
+      "icon": "twitter",
+      "url": "https://twitter.com/tuusuario",
+      "color": "#1DA1F2"
+    },
+    {
+      "name": "Pinterest",
+      "icon": "pinterest",
+      "url": "https://pinterest.com/tuperfil",
+      "color": "#E60023"
+    },
+    {
+      "name": "LinkedIn",
+      "icon": "linkedin",
+      "url": "https://linkedin.com/in/tuperfil",
+      "color": "#0A66C2"
+    }
+  ],
+  "services": [
+    {
+      "id": "decisio",
+      "name": "Decisió",
+      "tagline": "Análisis de datos para decisiones estratégicas",
+      "description": "Implementamos sistemas de Business Intelligence que convierten tus datos en insights accionables para mejorar la toma de decisiones.",
+      "icon": "📊",
+      "badge": "Análisis"
+    },
+    {
+      "id": "intelagro",
+      "name": "IntelAgro",
+      "tagline": "Tecnología para agricultura inteligente",
+      "description": "Soluciones IoT y análisis predictivo para optimizar cultivos, reducir costos y aumentar productividad agrícola.",
+      "icon": "🌱",
+      "badge": "Agricultura"
+    },
+    {
+      "id": "optivus",
+      "name": "Optivus",
+      "tagline": "Optimización de procesos empresariales",
+      "description": "Automatización y mejora de procesos con IA para reducir tiempos, eliminar errores y escalar tu negocio.",
+      "icon": "⚙️",
+      "badge": "Automatización"
+    }
+  ],
+  "projects": {
+    "title": "PROYECTOS",
+    "tagline": "Cumplimiento",
+    "featured": {
+      "title": "Cloud Nativo en Digital Agro",
+      "description": "Implementación de infraestructura cloud nativa para plataforma de agricultura digital que maneja 10,000+ sensores IoT en tiempo real.",
+      "image": "https://images.unsplash.com/photo-1530836369250-ef72a3f5cda8?w=800&h=600&fit=crop",
+      "tags": ["AWS", "IoT", "Real-time Analytics"]
+    },
+    "cta": "VER"
+  }
+}
